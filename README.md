@@ -1,6 +1,6 @@
 ### Hi there, I'm Jonas 👋
 
-Software Developer focused on **networking, backend systems, and reliable developer tools**. I enjoy building clean, maintainable software from the ground up.
+Software Developer focused on **networking, virtualization, backend systems, and reliable developer tools**. I enjoy building clean, maintainable software from the ground up.
 
 #### Experience
 - **Software Developer** @ **Airbus Defence and Space** *(2024 – Present)*
