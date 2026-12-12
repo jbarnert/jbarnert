@@ -3,7 +3,7 @@
 Software Developer focused on **networking, virtualization, backend systems, and reliable developer tools**. I enjoy building clean, maintainable software from the ground up.
 
 #### Experience
-- **Software Developer** @ **Airbus Defence and Space** *(2024 – Present)*
+- **Dual Student** @ **Airbus Defence and Space** *(2024 – Present)*
   - Developing reliable software solutions for **flight test and flight simulation**, with a focus on clean architecture, performance, and maintainability.
 
 #### Tech Stack
