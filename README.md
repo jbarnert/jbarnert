@@ -11,7 +11,7 @@ Software Developer focused on **networking, virtualization, backend systems, and
 - **Focus Areas:** Flight Simulation Visual Systems, Networking, Backend Development, Linux
 
 #### Featured Projects
-- **[klick](https://github.com/jbarnert/klick)** — Fast, zero-fuss peer-to-peer file sharing over the local network. (WIP)
+- **[klick](https://github.com/jbarnert/klick)** — Fast, serverless peer-to-peer file sharing over the local network.
 - **[DockForge](https://github.com/jbarnert/DockForge)** — Sleek, modern multi-user Docker container orchestrator. (WIP)
 
 #### Connect
